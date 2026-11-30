@@ -38,6 +38,8 @@ function loadCategory(category) {
                     placeholder.textContent = "Select a memory to view its details.";
                     memoryDetails.appendChild(placeholder);
 
+                    ///
+
                     data.memories.forEach(memory => {
                         const entry = document.createElement("li");
                         const button = document.createElement("button");
@@ -45,7 +47,7 @@ function loadCategory(category) {
                         button.classList.add("memory-entry");
                         button.textContent = memory.name;
 
-                        button.addEventListener("click", () => {
+                        button.addEventListener("click", () => { //memory details when we click a memory
                             memoryList.querySelectorAll(".memory-entry").forEach(item => {
                                 item.classList.remove("active");
                             });

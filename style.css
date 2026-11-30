@@ -305,14 +305,15 @@ main {
 
 #rank-lists {
     flex: 1;
-    min-width: 0;
+    min-width: 60%;
     max-height: 650px;
     overflow-y: auto;
+    overflow-x: hidden;
     padding: 20px;
     box-sizing: border-box;
     background-color: var(--base-color);
     border: 1px solid #f8f6ee;
-    border-radius: 10px;
+
 }
 
 #rank-lists:empty {
@@ -323,6 +324,7 @@ main {
     display: grid;
     grid-template-columns: minmax(170px, 230px) minmax(0, 1fr);
     gap: 20px;
+    width: 800px;
 }
 
 .memory-list {
